@@ -1,0 +1,5 @@
+package com.SpringBoot.Campus_Service.service;
+
+public class AIService {
+
+}
